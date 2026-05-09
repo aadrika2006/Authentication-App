@@ -313,8 +313,6 @@ Author
 
 Aadrika Awasthi
 
-GitHub: your-github-username
-
 License
 
 This project is licensed under the MIT License.
